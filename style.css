@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    background-color: rgb(253, 171, 231);
+}
+p {
+    animation: 15s;
+    animation-name: slidein;
+    font-size: 3em;
+    color: brown;
+    align-items: center;
+    text-align: center;
+}
+img {
+  max-width: 100%;
+  width: 300px;
+  height: auto;
+}
+
+@keyframes slidein {
+    from{
+        margin-top: 100%;
+        width: 300%;
+        transform: scale(1);
+    }
+    
+}
